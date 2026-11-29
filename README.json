@@ -21,7 +21,7 @@
                 "open_issues": 284,
                 "owner": "unicorn-engine",
                 "repo": "unicorn",
-                "stars": 9625,
+                "stars": 9624,
                 "topics": [
                   "arm",
                   "arm64",
@@ -61,7 +61,7 @@
                 "open_issues": 353,
                 "owner": "capstone-engine",
                 "repo": "capstone",
-                "stars": 9228,
+                "stars": 9229,
                 "topics": [
                   "arm",
                   "arm64",
@@ -99,11 +99,11 @@
                 "id": 146060123,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-28T08:26:58Z",
+                "last_commit": "2026-11-29T07:58:56Z",
                 "open_issues": 10,
                 "owner": "blacktop",
                 "repo": "ipsw",
-                "stars": 3966,
+                "stars": 3968,
                 "topics": [
                   "apple",
                   "class-dump",
@@ -280,7 +280,7 @@
                     "open_issues": 8,
                     "owner": "onethawt",
                     "repo": "idaplugins-list",
-                    "stars": 3856,
+                    "stars": 3857,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T21:17:26.012Z"
@@ -1051,7 +1051,7 @@
                     "open_issues": 3,
                     "owner": "apple",
                     "repo": "darwin-xnu",
-                    "stars": 11273,
+                    "stars": 11274,
                     "topics": [
                       "kernel"
                     ]
@@ -1249,7 +1249,7 @@
                     "id": 10607356,
                     "language": "C++",
                     "license": "GPL-3.0",
-                    "last_commit": "2026-11-25T20:53:39Z",
+                    "last_commit": "2026-11-28T22:29:59Z",
                     "open_issues": 21,
                     "owner": "darlinghq",
                     "repo": "darling-dmg",
@@ -1459,7 +1459,7 @@
                     "id": 19316865,
                     "language": "C",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-25T10:19:04Z",
+                    "last_commit": "2026-11-29T14:45:24Z",
                     "open_issues": 15,
                     "owner": "mikebrady",
                     "repo": "shairport-sync",
@@ -1914,11 +1914,11 @@
                     "id": 44838949,
                     "language": "Swift",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-28T14:01:21Z",
-                    "open_issues": 9692,
+                    "last_commit": "2026-11-29T17:16:09Z",
+                    "open_issues": 9701,
                     "owner": "swiftlang",
                     "repo": "swift",
-                    "stars": 70627,
+                    "stars": 70637,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T21:17:26.012Z"
@@ -2138,7 +2138,7 @@
                     "open_issues": 20,
                     "owner": "AsahiLinux",
                     "repo": "docs",
-                    "stars": 2337,
+                    "stars": 2338,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T21:17:26.012Z"
@@ -2162,8 +2162,8 @@
                     "id": 215875945,
                     "language": "LLVM",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-28T18:27:58Z",
-                    "open_issues": 664,
+                    "last_commit": "2026-11-29T18:55:29Z",
+                    "open_issues": 666,
                     "owner": "swiftlang",
                     "repo": "llvm-project",
                     "stars": 1250,
@@ -2484,11 +2484,11 @@
                     "id": 357904774,
                     "language": "Python",
                     "license": "GPL-3.0",
-                    "last_commit": "2026-11-27T13:42:28Z",
-                    "open_issues": 32,
+                    "last_commit": "2026-11-29T09:23:38Z",
+                    "open_issues": 31,
                     "owner": "doronz88",
                     "repo": "pymobiledevice3",
-                    "stars": 3110,
+                    "stars": 3114,
                     "topics": [
                       "afc",
                       "instruments",
@@ -2651,7 +2651,7 @@
                     "open_issues": 340,
                     "owner": "libimobiledevice",
                     "repo": "idevicerestore",
-                    "stars": 2040,
+                    "stars": 2043,
                     "topics": [
                       "c",
                       "firmware",
@@ -2888,7 +2888,7 @@
                     "open_issues": 10,
                     "owner": "libyal",
                     "repo": "dtformats",
-                    "stars": 203,
+                    "stars": 204,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T21:17:26.012Z"
@@ -2984,7 +2984,7 @@
             "open_issues": 168,
             "owner": "axi0mX",
             "repo": "ipwndfu",
-            "stars": 7469,
+            "stars": 7471,
             "topics": []
           },
           "first_seen": "2026-08-28T21:17:26.012Z"
@@ -3324,7 +3324,7 @@
             "open_issues": 10,
             "owner": "corellium",
             "repo": "projectsandcastle",
-            "stars": 2129,
+            "stars": 2131,
             "topics": []
           },
           "first_seen": "2026-08-28T21:17:26.012Z"
@@ -3372,7 +3372,7 @@
             "open_issues": 62,
             "owner": "mvt-project",
             "repo": "mvt",
-            "stars": 16235,
+            "stars": 16240,
             "topics": [
               "android",
               "forensics",
@@ -3410,7 +3410,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T18:36:13.316Z",
+    "last_updated": "2026-11-29T18:57:13.555Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of reverse engineered Apple things, as well as a machine-readable database of Apple hardware",
