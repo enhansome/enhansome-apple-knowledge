@@ -21,7 +21,7 @@
                 "open_issues": 284,
                 "owner": "unicorn-engine",
                 "repo": "unicorn",
-                "stars": 9628,
+                "stars": 9631,
                 "topics": [
                   "arm",
                   "arm64",
@@ -57,11 +57,11 @@
                 "id": 14735429,
                 "language": "C",
                 "license": null,
-                "last_commit": "2026-11-26T16:24:02Z",
+                "last_commit": "2026-12-01T13:47:21Z",
                 "open_issues": 355,
                 "owner": "capstone-engine",
                 "repo": "capstone",
-                "stars": 9230,
+                "stars": 9233,
                 "topics": [
                   "arm",
                   "arm64",
@@ -99,11 +99,11 @@
                 "id": 146060123,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-30T10:18:15Z",
-                "open_issues": 12,
+                "last_commit": "2026-12-02T03:32:06Z",
+                "open_issues": 13,
                 "owner": "blacktop",
                 "repo": "ipsw",
-                "stars": 3973,
+                "stars": 4025,
                 "topics": [
                   "apple",
                   "class-dump",
@@ -148,7 +148,7 @@
                     "open_issues": 20,
                     "owner": "alephsecurity",
                     "repo": "xnu-qemu-arm64",
-                    "stars": 1463,
+                    "stars": 1464,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T21:17:26.012Z"
@@ -186,7 +186,7 @@
                 "open_issues": 20,
                 "owner": "alephsecurity",
                 "repo": "xnu-qemu-arm64",
-                "stars": 1463,
+                "stars": 1464,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:17:26.012Z"
@@ -663,7 +663,7 @@
                     "open_issues": 71,
                     "owner": "geohot",
                     "repo": "qira",
-                    "stars": 4072,
+                    "stars": 4073,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T21:17:26.012Z"
@@ -723,7 +723,7 @@
             "open_issues": 261,
             "owner": "OWASP",
             "repo": "mastg",
-            "stars": 13386,
+            "stars": 13388,
             "topics": [
               "android",
               "android-application",
@@ -866,7 +866,7 @@
                 "open_issues": 21,
                 "owner": "seemoo-lab",
                 "repo": "internalblue",
-                "stars": 794,
+                "stars": 795,
                 "topics": [
                   "android",
                   "ble",
@@ -1176,7 +1176,7 @@
                     "open_issues": 10,
                     "owner": "libyal",
                     "repo": "libfsapfs",
-                    "stars": 437,
+                    "stars": 438,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T21:17:26.012Z"
@@ -1459,11 +1459,11 @@
                     "id": 19316865,
                     "language": "C",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-30T18:58:43Z",
-                    "open_issues": 17,
+                    "last_commit": "2026-12-01T15:00:10Z",
+                    "open_issues": 16,
                     "owner": "mikebrady",
                     "repo": "shairport-sync",
-                    "stars": 9060,
+                    "stars": 9061,
                     "topics": [
                       "airplay",
                       "airplay-2",
@@ -1914,11 +1914,11 @@
                     "id": 44838949,
                     "language": "Swift",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-30T23:44:50Z",
-                    "open_issues": 9704,
+                    "last_commit": "2026-12-02T08:09:12Z",
+                    "open_issues": 9698,
                     "owner": "swiftlang",
                     "repo": "swift",
-                    "stars": 70641,
+                    "stars": 70650,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T21:17:26.012Z"
@@ -2138,7 +2138,7 @@
                     "open_issues": 20,
                     "owner": "AsahiLinux",
                     "repo": "docs",
-                    "stars": 2338,
+                    "stars": 2341,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T21:17:26.012Z"
@@ -2162,8 +2162,8 @@
                     "id": 215875945,
                     "language": "LLVM",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-30T23:49:05Z",
-                    "open_issues": 663,
+                    "last_commit": "2026-12-02T08:18:48Z",
+                    "open_issues": 668,
                     "owner": "swiftlang",
                     "repo": "llvm-project",
                     "stars": 1250,
@@ -2342,7 +2342,7 @@
                 "open_issues": 11,
                 "owner": "hollance",
                 "repo": "neural-engine",
-                "stars": 2554,
+                "stars": 2555,
                 "topics": [
                   "ane",
                   "coreml",
@@ -2458,10 +2458,10 @@
                     "language": "C",
                     "license": "LGPL-2.1",
                     "last_commit": "2026-11-25T14:31:31Z",
-                    "open_issues": 849,
+                    "open_issues": 850,
                     "owner": "libimobiledevice",
                     "repo": "libimobiledevice",
-                    "stars": 8399,
+                    "stars": 8407,
                     "topics": [
                       "c",
                       "ios",
@@ -2485,10 +2485,10 @@
                     "language": "Python",
                     "license": "GPL-3.0",
                     "last_commit": "2026-11-30T06:55:58Z",
-                    "open_issues": 31,
+                    "open_issues": 32,
                     "owner": "doronz88",
                     "repo": "pymobiledevice3",
-                    "stars": 3124,
+                    "stars": 3133,
                     "topics": [
                       "afc",
                       "instruments",
@@ -2551,7 +2551,7 @@
                     "open_issues": 37,
                     "owner": "libimobiledevice",
                     "repo": "libirecovery",
-                    "stars": 669,
+                    "stars": 670,
                     "topics": [
                       "dfu",
                       "iboot",
@@ -2586,7 +2586,7 @@
                     "open_issues": 104,
                     "owner": "libimobiledevice",
                     "repo": "usbmuxd",
-                    "stars": 1806,
+                    "stars": 1807,
                     "topics": [
                       "c",
                       "daemon",
@@ -2651,7 +2651,7 @@
                     "open_issues": 341,
                     "owner": "libimobiledevice",
                     "repo": "idevicerestore",
-                    "stars": 2042,
+                    "stars": 2046,
                     "topics": [
                       "c",
                       "firmware",
@@ -3150,7 +3150,7 @@
                 "id": 216352069,
                 "language": "Makefile",
                 "license": "0BSD",
-                "last_commit": "2026-11-27T12:41:06Z",
+                "last_commit": "2026-12-01T12:05:01Z",
                 "open_issues": 203,
                 "owner": "ProcursusTeam",
                 "repo": "Procursus",
@@ -3182,7 +3182,7 @@
                 "open_issues": 13,
                 "owner": "tealbathingsuit",
                 "repo": "ellekit",
-                "stars": 740,
+                "stars": 741,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:17:26.012Z"
@@ -3277,7 +3277,7 @@
             "open_issues": 48,
             "owner": "checkra1n",
             "repo": "PongoOS",
-            "stars": 2783,
+            "stars": 2784,
             "topics": [
               "bootloader",
               "checkra1n",
@@ -3324,7 +3324,7 @@
             "open_issues": 10,
             "owner": "corellium",
             "repo": "projectsandcastle",
-            "stars": 2131,
+            "stars": 2132,
             "topics": []
           },
           "first_seen": "2026-08-28T21:17:26.012Z"
@@ -3368,11 +3368,11 @@
             "id": 386524895,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-30T09:03:08Z",
-            "open_issues": 63,
+            "last_commit": "2026-12-01T00:31:43Z",
+            "open_issues": 65,
             "owner": "mvt-project",
             "repo": "mvt",
-            "stars": 16255,
+            "stars": 16268,
             "topics": [
               "android",
               "forensics",
@@ -3410,7 +3410,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T23:49:35.373Z",
+    "last_updated": "2026-12-02T08:21:30.957Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of reverse engineered Apple things, as well as a machine-readable database of Apple hardware",
@@ -3422,7 +3422,7 @@
       "open_issues": 5,
       "owner": "hack-different",
       "repo": "apple-knowledge",
-      "stars": 1439,
+      "stars": 1440,
       "topics": [
         "apple",
         "apple-silicon",
